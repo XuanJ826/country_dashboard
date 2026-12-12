@@ -1,7 +1,7 @@
 {
-  "change_note": "new or revised observations: V39079, BD.CDN.10YR.DQ.YLD, CUUR0000SA0, EFFR, US10Y",
+  "change_note": "new or revised observations: V39079, BD.CDN.10YR.DQ.YLD, EFFR, US10Y",
   "check_type": "GitHub Actions weekday scheduled refresh",
-  "last_success_utc": "2026-12-11T11:22:11+00:00",
+  "last_success_utc": "2026-12-12T11:40:36+00:00",
   "raw_latest": {
     "2062815": {
       "date": "2026-11-01",
@@ -20,28 +20,28 @@
       "value": 4544.6
     },
     "BD.CDN.10YR.DQ.YLD": {
-      "date": "2026-12-09",
-      "value": 3.62
+      "date": "2026-12-10",
+      "value": 3.59
     },
     "CUUR0000SA0": {
       "date": "2026-11-01",
       "value": 336.04
     },
     "EFFR": {
-      "date": "2026-12-09",
-      "value": 3.89
+      "date": "2026-12-10",
+      "value": 4.14
     },
     "H10_CADUSD": {
       "date": "2026-12-04",
       "value": 1.4198
     },
     "US10Y": {
-      "date": "2026-12-10",
-      "value": 4.93
+      "date": "2026-12-11",
+      "value": 4.88
     },
     "V39079": {
-      "date": "2026-12-09",
-      "value": 2.5
+      "date": "2026-12-10",
+      "value": 2.75
     }
   },
   "source_count": 10
