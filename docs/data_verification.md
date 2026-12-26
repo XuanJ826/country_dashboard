@@ -2,13 +2,13 @@
 
 This table records one current observation from each source series used by the dashboard. The refresh script reads the official publisher endpoint, checks that each series has a dated numeric observation, and retains the source precision. Derived dashboard measures are verified through their component observations and documented formulas below.
 
-Last verified: **2026-12-25T02:05:42+00:00** (UTC).
+Last verified: **2026-12-26T01:59:40+00:00** (UTC).
 
 | Source series | Date | Retrieved source value | Original source | Result |
 |---|---:|---:|---|---|
 | `H10_CADUSD` — Federal Reserve Board H.10 — Canadian dollars per U.S. dollar spot rate | 2026-12-18 | 1.4418 | [Federal Reserve Board H.10](https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm) | Source pull matched; no estimate or manual adjustment |
 | `V39079` — Bank of Canada — target for the overnight rate | 2026-12-23 | 2.75 | [Bank of Canada](https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2015-01-01) | Source pull matched; no estimate or manual adjustment |
-| `BD.CDN.10YR.DQ.YLD` — Bank of Canada — Government of Canada 10-year benchmark yield | 2026-12-23 | 3.73 | [Bank of Canada](https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?start_date=2015-01-01) | Source pull matched; no estimate or manual adjustment |
+| `BD.CDN.10YR.DQ.YLD` — Bank of Canada — Government of Canada 10-year benchmark yield | 2026-12-24 | 3.7 | [Bank of Canada](https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?start_date=2015-01-01) | Source pull matched; no estimate or manual adjustment |
 | `41690973` — Statistics Canada — Canada all-items CPI index (published reference base) | 2026-11-01 | 169.3 | [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401) | Source pull matched; no estimate or manual adjustment |
 | `87008984` — Statistics Canada — merchandise trade balance, balance-of-payments basis | 2026-10-01 | 4544.6 | [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210001101) | Source pull matched; no estimate or manual adjustment |
 | `62305752` — Statistics Canada — real GDP at market prices, chained 2017 dollars | Q3 2026 | 2547648.0 | [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610010401) | Source pull matched; no estimate or manual adjustment |

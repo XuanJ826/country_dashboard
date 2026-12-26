@@ -1,7 +1,7 @@
 {
-  "change_note": "new or revised observations: V39079, BD.CDN.10YR.DQ.YLD, EFFR, US10Y",
+  "change_note": "new or revised observations: BD.CDN.10YR.DQ.YLD",
   "check_type": "GitHub Actions weekday scheduled refresh",
-  "last_success_utc": "2026-12-25T02:05:42+00:00",
+  "last_success_utc": "2026-12-26T01:59:40+00:00",
   "raw_latest": {
     "2062815": {
       "date": "2026-11-01",
@@ -20,8 +20,8 @@
       "value": 4544.6
     },
     "BD.CDN.10YR.DQ.YLD": {
-      "date": "2026-12-23",
-      "value": 3.73
+      "date": "2026-12-24",
+      "value": 3.7
     },
     "CUUR0000SA0": {
       "date": "2026-11-01",
