@@ -1,7 +1,7 @@
 {
-  "change_note": "new or revised observations: BD.CDN.10YR.DQ.YLD",
+  "change_note": "new or revised observations: H10_CADUSD, EFFR, US10Y",
   "check_type": "GitHub Actions weekday scheduled refresh",
-  "last_success_utc": "2026-12-26T01:59:40+00:00",
+  "last_success_utc": "2026-12-29T04:06:52+00:00",
   "raw_latest": {
     "2062815": {
       "date": "2026-11-01",
@@ -28,15 +28,15 @@
       "value": 336.04
     },
     "EFFR": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "value": 4.14
     },
     "H10_CADUSD": {
-      "date": "2026-12-18",
-      "value": 1.4418
+      "date": "2026-12-24",
+      "value": 1.4339
     },
     "US10Y": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04
     },
     "V39079": {
